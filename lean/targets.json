@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-071532-BD0E-BlockLatinRectangleExtensionsUpToOneFifth",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dbe32976e0e91c34ad8c75f00c4ab9d70416e00885506f6e4f632130cdd2e1cb",
+      "source": {
+        "revision": "3657f29a39715ae5ebee2fd495d91fa7530e1820",
+        "path": "README.md",
+        "sha256": "c351c3efb19965d5063048841a58a288347c8550696bfdc06831b8777a15d37e",
+        "authors": [
+          "C. D. Godsil",
+          "Brendan D. McKay"
+        ],
+        "locator": "Conjecture A, Theorem 7.1 clause, printed p. 42 (PDF p. 24). Theorem 7.1 and its six-term formula, printed pp. 41–42 (PDF pp. 23–24), formula on printed p. 41 (PDF p. 23).",
+        "prior_credit": "Godsil and McKay proved the six-term expansion in Theorem 7.1 for heights with a fixed positive power saving and proposed the uniform extension in Conjecture A. McKay and Wanless established the extremal characterization when there are at least five blocks and the block size is at least two. Eric Li gave a pointwise determinant estimate in sublinear height ranges. Peter McCullagh’s Section 3 gives the determinant approximation with logarithmic error of order inverse width. For the normalized complement block matrix, the nonconstant block vectors give eigenvalues of magnitude equal to the ratio of the height to the missing row count. All remaining nonconstant eigenvalues vanish. The entry deviations are bounded and the spectral gap is at least three quarters. The determinant expansion gives the six highest-degree coefficients, with seventh-order remainder in the height-to-width ratio, and the lower-degree coefficients contribute at most inverse width. This suffices from the six-sevenths power of the width onward. The original Theorem 7.1 with a one-seventh power saving supplies the smaller heights."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $n$ and $k$ be positive integers with $k\\mid n$ and $5k\\le n$. Let $R$ be a labelled $k\\times n$ Latin rectangle on $n$ symbols. Each row is a permutation of the symbols, and each column has distinct entries. Its column–symbol graph joins column $c$ to symbol $s$ exactly when $s$ occurs in column $c$. Assume this graph is a disjoint union of $n/k$ copies of $K_{k,k}$, with the two sides given by columns and symbols.\n\nLet $E(R)$ be the number of permutations of the $n$ symbols that can be appended as one new row, with the symbol in each column avoiding all entries already present in that column. Define\n\n$$\n\\begin{aligned}\nP(k,n)={}&\\frac{k}{2n}+\\frac{k(3k-1)}{6n^2}+\\frac{k^2(3k-2)}{4n^3}\\\\\n&+\\frac{k(75k^3-80k^2+15k+2)}{60n^4}\\\\\n&+\\frac{k^2(26k^3-40k^2+11k+5)}{12n^5}\\\\\n&+\\frac{k(161k^5-336k^4+105k^3+98k^2-21k-1)}{42n^6}.\n\\end{aligned}\n$$\n\nDo there exist a real constant $C>0$ and a natural number $N$ such that for every $n\\ge N$, every eligible $k$, and every such $R$, there is a real $e$ satisfying\n\n$$\nE(R)=n!\\left(1-\\frac{k}{n}\\right)^n\\exp\\bigl(P(k,n)+e\\bigr),\n\\qquad |e|\\le C\\left(\\frac{k}{n}\\right)^7.\n$$",
+          "title": "Godsil and McKay’s conjecture on one-row extensions of block-structured Latin rectangles with height at most one fifth of the width",
+          "value": "The target fixes all six correction terms for the one-row extension count of every labelled block-structured Latin rectangle and requires one seventh-order error bound throughout the enlarged height range."
+        },
+        "zh": {
+          "statement": "设 $n$ 和 $k$ 为正整数，满足 $k\\mid n$ 及 $5k\\le n$。设 $R$ 为使用 $n$ 个符号的带标号 $k\\times n$ 拉丁矩形。每行是这组符号的一个排列，每列的元素互不相同。在它的列–符号二部图中，当且仅当符号 $s$ 已出现在第 $c$ 列时，列 $c$ 与符号 $s$ 之间有边。假设该二部图由 $n/k$ 个互不相交的 $K_{k,k}$ 组成，两侧顶点分别是列和符号。\n\n令 $E(R)$ 为可在 $R$ 末尾追加为新一行的符号排列数。新行的每一列必须避开该列已有的所有符号。定义\n\n$$\n\\begin{aligned}\nP(k,n)={}&\\frac{k}{2n}+\\frac{k(3k-1)}{6n^2}+\\frac{k^2(3k-2)}{4n^3}\\\\\n&+\\frac{k(75k^3-80k^2+15k+2)}{60n^4}\\\\\n&+\\frac{k^2(26k^3-40k^2+11k+5)}{12n^5}\\\\\n&+\\frac{k(161k^5-336k^4+105k^3+98k^2-21k-1)}{42n^6}.\n\\end{aligned}\n$$\n\n是否存在实常数 $C>0$ 和自然数 $N$，使得对每个满足 $n\\ge N$ 的 $n$、每个符合上述条件的 $k$ 以及每个这样的 $R$，都存在实数 $e$ 满足\n\n$$\nE(R)=n!\\left(1-\\frac{k}{n}\\right)^n\\exp\\bigl(P(k,n)+e\\bigr),\n\\qquad |e|\\le C\\left(\\frac{k}{n}\\right)^7.\n$$",
+          "title": "Godsil 与 McKay 关于行数至多为列数五分之一的块式拉丁矩形单行扩展计数猜想",
+          "value": "该命题固定任意带标号块式拉丁矩形单行扩展计数的六项修正，并要求在扩大的行数范围内使用同一个七阶误差界。"
+        }
+      }
+    }
+  }
 }
